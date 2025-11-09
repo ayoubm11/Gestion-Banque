@@ -1,0 +1,6 @@
+[submodule "GCBank"]
+	path = GCBank
+	url = https://github.com/ayoubm11/GCBank.git
+[submodule "GCBank_front"]
+	path = GCBank_front
+	url = https://github.com/ayoubm11/GCBank_front.git
